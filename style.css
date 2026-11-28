@@ -1,10 +1,43 @@
 body{
-    margin-left: 1050px;
-    margin-right: 650px;
+   
     background-color: #dce3ec;
 }
+.heading{
+    display: flex;
+    flex-direction: row;
+}
+.main2{
+    max-width: 420px;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  padding: 20px;
+  border-radius: 14px;
+  border: 2px solid #cbd5e1;
+  line-height: 1.6;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.instruction{
+    display: flex;
+    flex-direction: column;
+}
+.title{
+    display: flex;
+    justify-content: center;
+    font-family: "Bungee", cursive;
+    font-size: 65px;
+    font-weight: bolder;
+    color: #0d9488;
+}
 .main{
-    margin-top: 100px;
+     margin-left: 300px;
+    margin-right: 50px;
+    margin-top: 20px;
     width: 346px;
     height: 556.833px;
     border: 2px solid black;
