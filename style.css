@@ -38,7 +38,10 @@ body{
      margin-left: 300px;
     margin-right: 50px;
     margin-top: 20px;
-    width: 346px;
+    width: 360px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
     height: 556.833px;
     border: 2px solid black;
     border-radius: 8px;

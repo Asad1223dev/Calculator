@@ -19,6 +19,7 @@ const minusBtn=document.querySelector("#btn-minus");
 const clearBtn=document.querySelector("#btn-clear");
 const equalBtn=document.querySelector("#btn-eq");
 const deleteBtn=document.querySelector("#btn-del");
+ 
 
 function canAddOperator() {
   const currentText = display.textContent;
@@ -35,6 +36,11 @@ function canAddOperator() {
         if(display.textContent==="0")
         {
             display.textContent="0";
+            if(display.textContent.length>18)
+            {
+                return console.error();
+                
+            }
         }
         else
         {
@@ -239,6 +245,12 @@ function canAddOperator() {
         }
      });
 
+     function formatResult(num){
+        if (Number.isFinite(num)){
+            return "Error";
+        }
+        return String(Number(num.toFixed(6)));
+     }
      equalBtn.addEventListener("click", function () {
        const text = display.textContent;
 
