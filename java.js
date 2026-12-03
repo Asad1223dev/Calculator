@@ -275,7 +275,8 @@ function canAddOperator() {
       if (Number(parts[1]) === 0) {
         display.textContent = "Error";
       } else {
-        display.textContent = Number(parts[0]) / Number(parts[1]);
+          const num= Number(parts[0]) / Number(parts[1]);
+        display.textContent=Number(num.toFixed(4));
       }
     }
   }
