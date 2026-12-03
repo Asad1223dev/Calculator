@@ -249,7 +249,7 @@ function canAddOperator() {
         if (Number.isFinite(num)){
             return "Error";
         }
-        return String(Number(num.toFixed(6)));
+        return String(Number(num.toFixed(4)));
      }
      equalBtn.addEventListener("click", function () {
        const text = display.textContent;
